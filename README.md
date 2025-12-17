@@ -7,13 +7,13 @@ Le joueur affronte des vagues d’ennemis dans une arène fermée, en combinant 
 
 L’objectif est de survivre aux vagues successives d’ennemis, puis d’accéder à la **salle du boss**, où l’attend une ultime confrontation.
 
-Le gameplay repose sur la **mobilité**, l’**esquive**, et le bon usage des armes et compétences à disposition.
+Le gameplay repose sur la **mobilité**, l’**esquive**, la **gestion des ressources** et le bon usage des armes et compétences à disposition.
 
 ---
 
 ## 🎮 Gameplay
 
-Le joueur dispose de :
+Le joueur dispose de plusieurs outils pour survivre :
 
 ### ⚔️ Armes
 - **Épée**  
@@ -24,9 +24,14 @@ Le joueur dispose de :
 
 ### 🔥 Capacité
 - **Boule de feu**  
-  Capacité offensive infligeant des dégâts à l’impact, idéale pour gérer des groupes d’ennemis ou infliger des dégâts importants.
+  Capacité offensive infligeant des dégâts à l’impact, efficace pour contrôler les ennemis et infliger des dégâts importants.
 
-La survie repose sur le **positionnement**, la **gestion des distances** et l’anticipation des attaques ennemies.
+### 🧪 Potions
+- **Potion de vie**  
+  Augmente la **vie du joueur** une fois récupérée.
+  
+- **Potion de vitesse**  
+  Augmente la **vélocité du joueur**, améliorant sa mobilité et sa capacité d’esquive.
 
 ---
 
@@ -37,7 +42,7 @@ Le jeu propose **trois types d’ennemis**, chacun avec un comportement distinct
 ### 🗡️ Ennemi corps à corps
 - Suit le joueur en permanence
 - Attaque uniquement à courte portée
-- Met la pression et force le déplacement constant
+- Force le joueur à rester en mouvement
 
 ### 🏹 Ennemi à distance
 - Attaque le joueur avec des projectiles
@@ -47,11 +52,23 @@ Le jeu propose **trois types d’ennemis**, chacun avec un comportement distinct
 ### 🪨 Boss — Golem
 Accessible après avoir terminé les vagues d’ennemis et être entré dans la salle du boss.
 
-- **Attaque lourde au corps à corps** lorsqu’il est proche
-- **Attaque à distance** : lance des rochers sur le joueur lorsqu’il est trop éloigné
-- Alterne ses comportements selon la position du joueur
+- Attaque lourde au corps à corps
+- Attaque à distance : lance des rochers lorsque le joueur est trop éloigné
+- Adapte son comportement selon la distance avec le joueur
 
-Le joueur peut **esquiver les attaques** en se déplaçant et en exploitant la mobilité offerte par l’arène.
+🔴 La **barre de vie du boss** est affichée à l’écran afin de suivre la progression du combat.
+
+Le joueur peut **esquiver les attaques** grâce à ses déplacements et à l’augmentation temporaire de sa vitesse.
+
+---
+
+## 🖥️ Interface utilisateur (UI)
+
+- **Barre de vie du joueur**
+- **Barre de vitesse du joueur**, indiquant l’effet actif de la potion de vitesse
+- **Barre de vie du boss**, visible lors du combat final
+
+Ces éléments permettent au joueur de gérer efficacement ses ressources et son positionnement.
 
 ---
 
@@ -60,19 +77,21 @@ Le joueur peut **esquiver les attaques** en se déplaçant et en exploitant la m
 - Arena shooter FPS dynamique  
 - Combats mêlant corps à corps et distance  
 - Système de vagues d’ennemis  
-- IA ennemie avec comportements distincts  
+- IA ennemie aux comportements variés  
+- Système de potions (vie et vitesse)  
 - Boss final avec patterns d’attaque  
-- Esquive et déplacements essentiels à la survie  
+- Interface de combat claire et lisible  
+- Mobilité et esquive au cœur du gameplay  
 
 ---
 
 ## 🧠 Objectifs du projet
 
-- Concevoir un **gameplay d’arène nerveux et lisible**
-- Mettre en place des **IA ennemies variées**
-- Travailler l’équilibrage entre armes et capacité
-- Encourager la mobilité et l’esquive du joueur
-- Créer un combat de boss clair et progressif
+- Concevoir un **gameplay d’arène fluide et nerveux**
+- Mettre en place des **IA ennemies distinctes**
+- Travailler l’équilibrage entre armes, capacités et potions
+- Encourager la mobilité et la prise de décision rapide
+- Créer un combat de boss lisible et progressif
 
 ---
 
@@ -90,10 +109,10 @@ Le joueur peut **esquiver les attaques** en se déplaçant et en exploitant la m
 - Unreal Engine 5  
 - Blueprints  
 - IA comportementale  
-- Gestion des projectiles  
+- Système de projectiles  
 - Système de vagues  
-- Combat FPS  
-- Game feel et feedback joueur  
+- UI / HUD (barres de vie et de vitesse)  
+- Combat FPS et game feel  
 
 ---
 
